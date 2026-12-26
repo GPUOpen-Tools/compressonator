@@ -38,6 +38,8 @@
 #include "common_def.h"
 #include "bcn_common_api.h"
 
+#include <cstdlib>
+
 //-----------------------------------------------------------------------
 // When build is for CPU, we have some missing API calls common to GPU
 // Use CPU CMP_Core replacements
